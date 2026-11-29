@@ -882,58 +882,65 @@
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 111 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 111,
-    "sub": "https://www.animegg.org/embed/88964",
-    "dub": "https://www.animegg.org/embed/92360"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 112 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 112,
-    "sub": "https://www.animegg.org/embed/26079",
-    "dub": "https://www.animegg.org/embed/26080"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 113 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 113,
-    "sub": "https://www.animegg.org/embed/26077",
-    "dub": "https://www.animegg.org/embed/26078"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 114 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 114,
-    "sub": "https://www.animegg.org/embed/26081",
-    "dub": "https://www.animegg.org/embed/26082"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 115 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 115,
-    "sub": "https://www.animegg.org/embed/26089",
-    "dub": "https://www.animegg.org/embed/26090"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 116-117 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 116,
-    "sub": "https://www.animegg.org/embed/67269",
-    "dub": "https://www.animegg.org/embed/75609"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 117 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 117,
-    "sub": "https://www.animegg.org/embed/75610",
-    "dub": "https://www.animegg.org/embed/92361"
+    "sub": null,
+    "dub": null,
+    "error": "502 Server Error: Bad Gateway for url: https://www.animegg.org/naruto-episode-117"
   },
   {
     "mal_id": 20,
@@ -1362,10 +1369,11 @@
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 171 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 171,
-    "sub": "https://www.animegg.org/embed/26177",
-    "dub": "https://www.animegg.org/embed/26178"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
@@ -1386,50 +1394,56 @@
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 174 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 174,
-    "sub": "https://www.animegg.org/embed/26183",
-    "dub": "https://www.animegg.org/embed/26184"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 175 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 175,
-    "sub": "https://www.animegg.org/embed/26185",
-    "dub": "https://www.animegg.org/embed/26186"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 176 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 176,
-    "sub": "https://www.animegg.org/embed/26193",
-    "dub": "https://www.animegg.org/embed/26194"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 177 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 177,
-    "sub": "https://www.animegg.org/embed/26197",
-    "dub": "https://www.animegg.org/embed/26198"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 178 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 178,
-    "sub": "https://www.animegg.org/embed/26195",
-    "dub": "https://www.animegg.org/embed/26196"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 179 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 179,
-    "sub": "https://www.animegg.org/embed/26191",
-    "dub": "https://www.animegg.org/embed/26192"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
@@ -1442,34 +1456,38 @@
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 181 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 181,
-    "sub": "https://www.animegg.org/embed/26203",
-    "dub": "https://www.animegg.org/embed/26204"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 182 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 182,
-    "sub": "https://www.animegg.org/embed/26199",
-    "dub": "https://www.animegg.org/embed/26200"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 183 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 183,
-    "sub": "https://www.animegg.org/embed/26205",
-    "dub": "https://www.animegg.org/embed/26206"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 184 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 184,
-    "sub": "https://www.animegg.org/embed/26201",
-    "dub": "https://www.animegg.org/embed/26202"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
@@ -1570,18 +1588,20 @@
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 197 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 197,
-    "sub": "https://www.animegg.org/embed/26232",
-    "dub": "https://www.animegg.org/embed/26233"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 198 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 198,
-    "sub": "https://www.animegg.org/embed/26234",
-    "dub": "https://www.animegg.org/embed/26235"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
@@ -1698,18 +1718,20 @@
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 213 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 213,
-    "sub": "https://www.animegg.org/embed/26262",
-    "dub": "https://www.animegg.org/embed/26263"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 214 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 214,
-    "sub": "https://www.animegg.org/embed/67276",
-    "dub": "https://www.animegg.org/embed/92359"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
@@ -1730,33 +1752,37 @@
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 217 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 217,
-    "sub": "https://www.animegg.org/embed/26258",
-    "dub": "https://www.animegg.org/embed/26259"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 218 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 218,
-    "sub": "https://www.animegg.org/embed/26260",
-    "dub": "https://www.animegg.org/embed/26261"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 219 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 219,
-    "sub": "https://www.animegg.org/embed/26266",
-    "dub": "https://www.animegg.org/embed/26267"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 20,
     "tmdb_id": 46260,
-    "title": "Watch Naruto Episode 220 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 220,
-    "sub": "https://www.animegg.org/embed/26268",
-    "dub": "https://www.animegg.org/embed/26269"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   }
 ]

@@ -2,10 +2,11 @@
   {
     "mal_id": 1735,
     "tmdb_id": 31910,
-    "title": "Watch Naruto Shippuden Episode 1 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 1,
-    "sub": "https://www.animegg.org/embed/26743",
-    "dub": "https://www.animegg.org/embed/26744"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 1735,
@@ -18,26 +19,29 @@
   {
     "mal_id": 1735,
     "tmdb_id": 31910,
-    "title": "Watch Naruto Shippuden Episode 3 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 3,
-    "sub": "https://www.animegg.org/embed/26284",
-    "dub": "https://www.animegg.org/embed/26285"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 1735,
     "tmdb_id": 31910,
-    "title": "Watch Naruto Shippuden Episode 4 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 4,
-    "sub": "https://www.animegg.org/embed/26278",
-    "dub": "https://www.animegg.org/embed/26279"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 1735,
     "tmdb_id": 31910,
-    "title": "Watch Naruto Shippuden Episode 5 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 5,
-    "sub": "https://www.animegg.org/embed/26276",
-    "dub": "https://www.animegg.org/embed/26277"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 1735,
@@ -50,10 +54,11 @@
   {
     "mal_id": 1735,
     "tmdb_id": 31910,
-    "title": "Watch Naruto Shippuden Episode 7 | Subbed Dubbed Animegg",
+    "title": null,
     "episode_no": 7,
-    "sub": "https://www.animegg.org/embed/26749",
-    "dub": "https://www.animegg.org/embed/26750"
+    "sub": null,
+    "dub": null,
+    "error": "HTTPSConnectionPool(host='www.animegg.org', port=443): Read timed out. (read timeout=15)"
   },
   {
     "mal_id": 1735,
